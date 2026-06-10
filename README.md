@@ -73,6 +73,7 @@
 
 <p align="left">
   <a href="mailto:mahekpt1345@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mahek-patel-482804397"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/mahekpt1345-web"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
   <a href="https://queuepro-45hu.onrender.com"><img src="https://img.shields.io/badge/QueuePro-Live-2D5FA8?style=flat&logo=render&logoColor=white"/></a>
 </p>
